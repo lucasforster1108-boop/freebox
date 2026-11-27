@@ -1,4 +1,4 @@
-[中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | **한국어**
+[中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md) | **한국어**
 
 # FreeBox —— 무료 VPS 한 대로 셀프호스팅 기지 전체를
 

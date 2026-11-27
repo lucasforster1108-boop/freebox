@@ -1,4 +1,4 @@
-**中文** | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
+**中文** | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
 # FreeBox —— 一台免费 VPS，装下整个自托管基地
 
